@@ -137,7 +137,7 @@ jobs:
           ./apkeep \
             -a ${{ matrix.app }} \
             -d google-play \
-            -o device=px_9a \
+            -o 'acknowledge_dangers=true,device=px_9a' \
             -e ${{ secrets.APKEEP_EMAIL }} \
             -t ${{ secrets.APKEEP_AAS_TOKEN }} \
             ${{ env.apk_dir_path }}
